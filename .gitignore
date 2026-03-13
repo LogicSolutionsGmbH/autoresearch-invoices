@@ -18,3 +18,12 @@ AGENTS.md
 
 # Experimental code/artifacts
 dev/
+
+# Data (exported from MSSQL/S3)
+data/
+
+# Secrets
+.env
+
+# Run logs
+run.log
